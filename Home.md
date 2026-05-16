@@ -1,5 +1,3 @@
-# [Home](Home)
-
 ## Primeiros Passos
 - [Como Começar](Getting-Started)
 
