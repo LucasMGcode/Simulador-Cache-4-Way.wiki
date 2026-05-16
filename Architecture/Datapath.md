@@ -4,7 +4,7 @@ The datapath below illustrates the flow of a read operation in the `4-way` set-a
 
 **Visual Representation:**
 -   Editable SVG in Inkscape: [`assets/cache4way_datapath.svg`](https://github.com/LucasMGcode/Simulador-Cache-4-Way/blob/main/assets/cache4way_datapath.svg).
--   Documentation for dynamic markers: [`Inkscape-Drawing`](../Development-Notes/Inkscape-Drawing).
+-   Documentation for dynamic markers: [`Inkscape-Drawing`](Inkscape-Drawing).
 
 ```mermaid
 flowchart LR

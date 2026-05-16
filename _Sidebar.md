@@ -4,27 +4,27 @@
 - [Como Começar](Getting-Started)
 
 ## Arquitetura
-- [Datapath](Architecture/Datapath)
-- [Máquina de Estados Finitos (FSM)](Architecture/FSM)
-- [Contador de Bloco](Architecture/Block-Counter)
+- [Datapath](Datapath)
+- [Máquina de Estados Finitos (FSM)](FSM)
+- [Contador de Bloco](Block-Counter)
 
 ## Políticas de Cache
-- [Política LRU](Cache-Policies/LRU-Policy)
+- [Política LRU](LRU-Policy)
 
 ## Google Colab
-- [Notebook Colab](Google-Colab/Colab-Notebook)
-- [Melhorias no Colab](Google-Colab/Colab-Improvements)
+- [Notebook Colab](Colab-Notebook)
+- [Melhorias no Colab](Colab-Improvements)
 
 ## Notas de Desenvolvimento
-- [Backlog](Development-Notes/Backlog)
-- [Checklist](Development-Notes/Checklist)
-- [Desenho Inkscape](Development-Notes/Inkscape-Drawing)
+- [Backlog](Backlog)
+- [Checklist](Checklist)
+- [Desenho Inkscape](Inkscape-Drawing)
 
 ## Relatórios de Avaliação
-- [Avaliação da Cache](Evaluation-Reports/Cache-Evaluation)
+- [Avaliação da Cache](Cache-Evaluation)
 
 ## Tutoriais
-- [Tutorial Cache 4-Way](Tutorials/Cache-4-Way-Tutorial)
+- [Tutorial Cache 4-Way](Cache-4-Way-Tutorial)
 
 ## Melhorias Visuais
-- [Sugestões Visuais](Visual-Enhancements/Visual-Suggestions)
+- [Sugestões Visuais](Visual-Suggestions)

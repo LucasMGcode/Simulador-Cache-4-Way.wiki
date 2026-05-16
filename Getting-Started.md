@@ -45,4 +45,4 @@ O notebook:
 4. permite alternar entre `Validação técnica` e `Demonstração global`;
 5. renderiza o datapath, o log do acesso e a matriz global da cache em passos sincronizados.
 
-Consulte [Notebook Colab](Google-Colab/Colab-Notebook) para mais detalhes sobre o uso do notebook e [Melhorias no Colab](Google-Colab/Colab-Improvements) para entender as otimizações de layout e visualização.
+Consulte [Notebook Colab](Colab-Notebook) para mais detalhes sobre o uso do notebook e [Melhorias no Colab](Colab-Improvements) para entender as otimizações de layout e visualização.

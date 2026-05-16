@@ -21,9 +21,9 @@ O projeto mostra como os campos `tag`, `line` e `block offset` participam de:
 ## Por onde começar
 
 1. Leia [Como Começar](Getting-Started) para executar a simulação.
-2. Consulte [Datapath](Architecture/Datapath) para entender o caminho de leitura.
-3. Veja [Máquina de Estados Finitos (FSM)](Architecture/FSM) e [Contador de Bloco](Architecture/Block-Counter) para entender o controle de um acesso.
-4. Use [Notebook Colab](Google-Colab/Colab-Notebook) para explorar a execução de forma visual.
+2. Consulte [Datapath](Datapath) para entender o caminho de leitura.
+3. Veja [Máquina de Estados Finitos (FSM)](FSM) e [Contador de Bloco](Block-Counter) para entender o controle de um acesso.
+4. Use [Notebook Colab](Colab-Notebook) para explorar a execução de forma visual.
 
 ## Navegação
 
@@ -31,23 +31,23 @@ O projeto mostra como os campos `tag`, `line` e `block offset` participam de:
 - [Como Começar](Getting-Started)
 
 ### Arquitetura
-- [Datapath](Architecture/Datapath)
-- [Máquina de Estados Finitos (FSM)](Architecture/FSM)
-- [Contador de Bloco](Architecture/Block-Counter)
+- [Datapath](Datapath)
+- [Máquina de Estados Finitos (FSM)](FSM)
+- [Contador de Bloco](Block-Counter)
 
 ### Políticas de Cache
-- [Política LRU](Cache-Policies/LRU-Policy)
+- [Política LRU](LRU-Policy)
 
 ### Google Colab
-- [Notebook Colab](Google-Colab/Colab-Notebook)
-- [Melhorias no Colab](Google-Colab/Colab-Improvements)
+- [Notebook Colab](Colab-Notebook)
+- [Melhorias no Colab](Colab-Improvements)
 
 ### Notas de Desenvolvimento
-- [Backlog](Development-Notes/Backlog)
-- [Checklist](Development-Notes/Checklist)
-- [Desenho Inkscape](Development-Notes/Inkscape-Drawing)
+- [Backlog](Backlog)
+- [Checklist](Checklist)
+- [Desenho Inkscape](Inkscape-Drawing)
 
 ### Relatórios e Tutoriais
-- [Avaliação da Cache](Evaluation-Reports/Cache-Evaluation)
-- [Tutorial Cache 4-Way](Tutorials/Cache-4-Way-Tutorial)
-- [Sugestões Visuais](Visual-Enhancements/Visual-Suggestions)
+- [Avaliação da Cache](Cache-Evaluation)
+- [Tutorial Cache 4-Way](Cache-4-Way-Tutorial)
+- [Sugestões Visuais](Visual-Suggestions)
