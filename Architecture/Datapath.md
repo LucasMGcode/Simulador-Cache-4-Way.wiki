@@ -3,7 +3,7 @@
 The datapath below illustrates the flow of a read operation in the `4-way` set-associative cache.
 
 **Visual Representation:**
--   Editable SVG in Inkscape: [`assets/cache4way_datapath.svg`](../../assets/cache4way_datapath.svg).
+-   Editable SVG in Inkscape: [`assets/cache4way_datapath.svg`](https://github.com/LucasMGcode/Simulador-Cache-4-Way/blob/main/assets/cache4way_datapath.svg).
 -   Documentation for dynamic markers: [`Inkscape-Drawing`](../Development-Notes/Inkscape-Drawing).
 
 ```mermaid

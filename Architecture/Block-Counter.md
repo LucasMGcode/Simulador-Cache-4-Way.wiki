@@ -1,3 +1,5 @@
+# Block Counter
+
 The `block_counter` module is a simple synchronous counter used primarily during the `FILL_BLOCK` state of the FSM. Its purpose is to generate sequential block offsets to read/write data from/to the main RAM or cache data arrays.
 
 ## Parameters

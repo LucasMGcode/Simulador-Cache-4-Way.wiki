@@ -1,21 +1,35 @@
+# Como Começar
+
 Este guia detalha os passos para configurar e executar o simulador de cache 4-way.
 
 ## Requisitos
 
-Para executar a simulação, você precisará do **Icarus Verilog** instalado em seu sistema.
+Para executar a simulação localmente, você precisará do **Icarus Verilog** instalado em seu sistema.
 
-## Executando a Simulação
+## Executando a simulação
 
-1.  **Navegue até o diretório `src`:**
-    ```bash
-    cd src
-    ```
-2.  **Execute a simulação usando `make sim`:**
-    ```bash
-    make sim
-    ```
+1. Navegue até o diretório `src` do repositório principal:
 
-O testbench executará uma sequência de acessos à memória, imprimindo o endereço, `tag`, linha, bloco, status de `hit`, via selecionada e dados de saída para cada acesso. Ele também gera o arquivo `trace.csv`, que é utilizado pelo notebook Google Colab para visualizar o datapath com os valores de sinal em tempo real.
+   ```bash
+   cd src
+   ```
+
+2. Execute a simulação:
+
+   ```bash
+   make sim
+   ```
+
+O testbench executa duas sequências de leituras e imprime, para cada acesso, endereço, `tag`, linha, bloco, status de `hit`, via selecionada e dado de saída.
+
+## Arquivos gerados
+
+O comando `make sim` gera dois roteiros complementares:
+
+| Roteiro | Arquivos | Finalidade |
+|---|---|---|
+| Validação técnica | `trace.csv`, `trace_grid.csv` | Confirmar `hit`, `miss`, substituição, linhas e offsets. |
+| Demonstração global | `trace_demo.csv`, `trace_grid_demo.csv` | Mostrar a evolução completa dos `4 conjuntos x 4 vias`. |
 
 ## Usando o Google Colab
 
@@ -23,11 +37,12 @@ Para uma experiência interativa com visualização do datapath, utilize o noteb
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/LucasMGcode/Simulador-Cache-4-Way/blob/main/notebooks/cache4way_colab.ipynb)
 
-O notebook irá:
+O notebook:
 
-1.  Instalar o Icarus Verilog.
-2.  Clonar o repositório do projeto.
-3.  Executar a simulação para gerar o `trace.csv`.
-4.  Renderizar o datapath SVG, atualizando-o interativamente com os dados da simulação a cada passo.
+1. instala o Icarus Verilog;
+2. clona o repositório do projeto;
+3. executa a simulação para gerar os quatro traces;
+4. permite alternar entre `Validação técnica` e `Demonstração global`;
+5. renderiza o datapath, o log do acesso e a matriz global da cache em passos sincronizados.
 
-Consulte a página [Notebook Colab](Google-Colab/Colab-Notebook) para mais detalhes sobre o uso do notebook e a página [Melhorias no Colab](Google-Colab/Colab-Improvements) para entender as otimizações de layout e visualização.
+Consulte [Notebook Colab](Google-Colab/Colab-Notebook) para mais detalhes sobre o uso do notebook e [Melhorias no Colab](Google-Colab/Colab-Improvements) para entender as otimizações de layout e visualização.
